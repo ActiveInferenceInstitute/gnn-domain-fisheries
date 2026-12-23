@@ -1,3 +1,42 @@
-# gnn-domain-fisheries
+# Fisheries and changing ecosystems: when should a manager buy a better survey?
 
-Publication repository for Fisheries and changing ecosystems.
+**Status: unreleased research preprint; no DOI assigned.** Publication-ready manuscript for Fisheries and changing ecosystems in the Active Inference Institute GNN domain series, with the verified pilot code, pinned evidence, tests, historical receipt, six-chapter manuscript and tracked PDF, HTML and offline receipt.
+
+## Question
+
+When should a manager buy a better survey?
+
+## Findings
+
+- **Gate passes:** known fixed-survey trajectory reproduced (max error 0.0);
+  catchability diagnostic holds true biomass fixed at 100 while survey index
+  moves (147.5 rising / 62.0 falling) and joint monitoring recovers `q` exactly
+  noise-free; all trajectory values finite.
+- **Rising catchability (mean 16 seeds):** fixed survey policy spends **0.06**
+  mean years below the reference point and ends at 41.1 biomass vs **0.00** years
+  and 56.3–57.8 final biomass under precautionary/joint policies; fixed policy
+  reports the highest total yield (478.3) because it harvests harder on the
+  inflated survey index. Joint monitoring matches fixed yield with 2× monitoring
+  cost; precautionary policy trades yield (435.1) for lower biomass risk.
+- **Falling catchability:** fixed survey ends at 83.2 biomass (357.3 yield),
+  precautionary at 93.2 (228.9 yield), joint at 57.8 (456.0 yield, 2× cost).
+- **Stable:** all policies have 0 years below reference; fixed and joint ~456
+  total yield, precautionary 368.0 with higher final biomass (72.2).
+- Full tables: evidence/report.md (`evidence/report.md`), analysis.json (`evidence/analysis.json`).
+
+## Reproduce
+
+```sh
+PYTHON=python3.15 sh run.sh check
+PYTHON=python3.14 sh run.sh check
+PYTHON=python3.15 sh run.sh evidence
+PYTHON=python3.15 sh run.sh paper   # requires TEMPLATE_ROOT pinned Template checkout
+```
+
+`sh run.sh check` runs the pilot tests plus publication checks. `sh run.sh evidence` verifies the committed evidence manifest and source hashes. The tracked artifacts are `paper/gnn-domain-fisheries.pdf`, `paper/gnn-domain-fisheries.html` and `paper/receipt.json`.
+
+## Scope and boundary
+
+Release scenario files with independent population and decision models. Vary catchability without changing biomass. Test whether agents mistake easier observation for population growth.
+
+See `docs/review.md` and `docs/claims.md` for limitations and claim provenance. Data and software provenance follow citation and FAIR-data practice.

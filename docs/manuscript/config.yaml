@@ -1,0 +1,33 @@
+paper:
+  title: "Fisheries and changing ecosystems: when should a manager buy a better survey?"
+  cover:
+    image: docs/manuscript/figures/cover.png
+    alt: "Graphical abstract. When should a manager buy a better survey?. Gate passes: known fixed-survey trajectory reproduced (max error 0.0); Rising catchability (mean 16 seeds): fixed survey policy spends 0.06 Falling catchability: fixed survey ends at 83.2 biomass (357.3 yield),. Scope: Release scenario files with independent population and decision models. Vary catchability without changing biomass. Test whether agents mistake easier observation for population growth."
+  frontmatter:
+  - 00a_plate.md
+  - 00b_plate.md
+  - 00c_plate.md
+  - 00d_plate.md
+authors:
+- name: Daniel Ari Friedman
+  affiliation: Active Inference Institute
+  email: daniel@activeinference.institute
+  orcid: 0000-0001-6232-9096
+publication:
+  release_status: unreleased
+metadata:
+  language: en
+manuscript_dir: docs/manuscript
+rendering:
+  section_breaks: false
+  figure_height_fraction: 0.59
+  front_matter_figure_height_fraction: 0.64
+  cover_height_fraction: 0.51
+  include_date: false
+render:
+  formats:
+    pdf: true
+    html: true
+    slides: false
+    docx: false
+    epub: false

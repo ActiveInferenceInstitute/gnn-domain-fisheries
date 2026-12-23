@@ -1,0 +1,38 @@
+{
+  "catchability_changes_survey_without_biomass_change": true,
+  "fixed_assumption_misreads_rising_catchability": true,
+  "joint_recovers_catchability_noise_free": true,
+  "rows": [
+    {
+      "catchability_year20": 1.0,
+      "fixed_biomass_error": 0.0,
+      "fixed_survey_apparent_biomass": 100.0,
+      "joint_biomass_proxy_error": 0.0,
+      "joint_q_hat": 1.0,
+      "regime": "stable",
+      "survey_index": 100.0,
+      "true_biomass": 100.0
+    },
+    {
+      "catchability_year20": 1.475,
+      "fixed_biomass_error": 47.5,
+      "fixed_survey_apparent_biomass": 147.5,
+      "joint_biomass_proxy_error": 0.0,
+      "joint_q_hat": 1.475,
+      "regime": "rising",
+      "survey_index": 147.5,
+      "true_biomass": 100.0
+    },
+    {
+      "catchability_year20": 0.62,
+      "fixed_biomass_error": -38.0,
+      "fixed_survey_apparent_biomass": 62.0,
+      "joint_biomass_proxy_error": 0.0,
+      "joint_q_hat": 0.62,
+      "regime": "falling",
+      "survey_index": 62.0,
+      "true_biomass": 100.0
+    }
+  ],
+  "true_biomass_held_fixed": 100.0
+}

@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-22",
+  "gate_checks": "known fixed-survey trajectory reproduced with zero noise; catchability diagnostic holds true biomass fixed while survey index changes and joint monitoring recovers q; trajectories finite and replay deterministic.",
+  "limitations": [
+    "Synthetic deterministic growth and catchability regimes; openMSE and licensed surveys were not used.",
+    "CPUE is an idealized unbiased biomass proxy when catchability shift is detected; real CPUE has hyperstability and effort confounding.",
+    "Three catchability regimes and 16 seeds each; no stock-specific claim."
+  ],
+  "policies": {
+    "fixed_survey_threshold": "assume q=1; harvest rate = 0.04 + 0.24*clip((survey_index-20)/60,0,1); monitoring cost 1",
+    "joint_monitoring": "compare survey index with CPUE proxy; if |log(q_hat)|>0.12 use CPUE biomass proxy else survey index; standard harvest rate; monitoring cost 2",
+    "precautionary_threshold": "assume q=1 with conservative threshold: rate = 0.03 + 0.17*clip((survey_index-35)/65,0,1); monitoring cost 1"
+  },
+  "release_boundary": "Local exploratory synthetic stock-survey-fleet pilot only. No remote writes, publication, merge or deposit. No real stock assessment or licensed survey claim.",
+  "schema": "fisheries-pilot-protocol/v1",
+  "study": "Deferred Study 17: Fisheries and changing ecosystems",
+  "synthetic_stock": {
+    "carrying_capacity": 100.0,
+    "cpue_noise_sd": 0.1,
+    "dynamics": "B_next = max(0.01, B + r*B*(1-B/K) - catch); survey index = q_t*B*survey_noise; CPUE proxy = B*cpue_noise",
+    "initial_biomass": 80.0,
+    "intrinsic_growth": 0.45,
+    "openmse_note": "openMSE was not downloaded; synthetic stock/survey process only.",
+    "reference_point": 40.0,
+    "regimes": {
+      "falling": "q_t = max(0.35, 1 - 0.020*year)",
+      "rising": "q_t = 1 + 0.025*year (technology/catchability increase)",
+      "stable": "q_t = 1.0"
+    },
+    "seed_base": 17100,
+    "seeds_per_regime": 16,
+    "survey_noise_sd": 0.08,
+    "years": 40
+  }
+}
