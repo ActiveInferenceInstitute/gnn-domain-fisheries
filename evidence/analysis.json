@@ -1,0 +1,225 @@
+{
+  "diagnostics": {
+    "catchability_changes_survey_without_biomass_change": true,
+    "fixed_assumption_misreads_rising_catchability": true,
+    "joint_recovers_catchability_noise_free": true,
+    "rows": [
+      {
+        "catchability_year20": 1.0,
+        "fixed_biomass_error": 0.0,
+        "fixed_survey_apparent_biomass": 100.0,
+        "joint_biomass_proxy_error": 0.0,
+        "joint_q_hat": 1.0,
+        "regime": "stable",
+        "survey_index": 100.0,
+        "true_biomass": 100.0
+      },
+      {
+        "catchability_year20": 1.475,
+        "fixed_biomass_error": 47.5,
+        "fixed_survey_apparent_biomass": 147.5,
+        "joint_biomass_proxy_error": 0.0,
+        "joint_q_hat": 1.475,
+        "regime": "rising",
+        "survey_index": 147.5,
+        "true_biomass": 100.0
+      },
+      {
+        "catchability_year20": 0.62,
+        "fixed_biomass_error": -38.0,
+        "fixed_survey_apparent_biomass": 62.0,
+        "joint_biomass_proxy_error": 0.0,
+        "joint_q_hat": 0.62,
+        "regime": "falling",
+        "survey_index": 62.0,
+        "true_biomass": 100.0
+      }
+    ],
+    "true_biomass_held_fixed": 100.0
+  },
+  "gate_checks": {
+    "all_finite": true,
+    "catchability_changes_survey_without_biomass_change": true,
+    "fixed_assumption_misreads_rising_catchability": true,
+    "joint_recovers_catchability_noise_free": true,
+    "known_trajectory_max_error": 0.0,
+    "known_trajectory_reproduced": true,
+    "pilot_gate_satisfied": true,
+    "trajectory_rows": 144
+  },
+  "regimes": {
+    "falling": {
+      "pairwise": {
+        "joint_monitoring_minus_fixed_survey_threshold": {
+          "final_biomass": -25.409197622,
+          "monitoring_cost": 1.0,
+          "total_yield": 98.72947473,
+          "years_below_reference": 0.0,
+          "yield_cv": -0.125559429
+        },
+        "joint_monitoring_minus_precautionary_threshold": {
+          "final_biomass": -35.405717296,
+          "monitoring_cost": 1.0,
+          "total_yield": 227.07116548,
+          "years_below_reference": 0.0,
+          "yield_cv": -0.232353542
+        },
+        "precautionary_threshold_minus_fixed_survey_threshold": {
+          "final_biomass": 9.996519673,
+          "monitoring_cost": 0.0,
+          "total_yield": -128.34169075,
+          "years_below_reference": 0.0,
+          "yield_cv": 0.106794113
+        }
+      },
+      "policies": {
+        "fixed_survey_threshold": {
+          "collapse_rate": 0.0,
+          "mean_biomass": 70.809951612,
+          "mean_final_biomass": 83.195965893,
+          "mean_monitoring_cost": 1.0,
+          "mean_total_yield": 357.279346433,
+          "mean_years_below_reference": 0.0,
+          "mean_yield_cv": 0.326773324,
+          "n": 16
+        },
+        "joint_monitoring": {
+          "collapse_rate": 0.0,
+          "mean_biomass": 58.608064032,
+          "mean_final_biomass": 57.786768271,
+          "mean_monitoring_cost": 2.0,
+          "mean_total_yield": 456.008821163,
+          "mean_years_below_reference": 0.0,
+          "mean_yield_cv": 0.201213895,
+          "n": 16
+        },
+        "precautionary_threshold": {
+          "collapse_rate": 0.0,
+          "mean_biomass": 83.273251427,
+          "mean_final_biomass": 93.192485567,
+          "mean_monitoring_cost": 1.0,
+          "mean_total_yield": 228.937655683,
+          "mean_years_below_reference": 0.0,
+          "mean_yield_cv": 0.433567436,
+          "n": 16
+        }
+      }
+    },
+    "rising": {
+      "pairwise": {
+        "joint_monitoring_minus_fixed_survey_threshold": {
+          "final_biomass": 16.68437399,
+          "monitoring_cost": 1.0,
+          "total_yield": -22.086389129,
+          "years_below_reference": -0.0625,
+          "yield_cv": 0.032539502
+        },
+        "joint_monitoring_minus_precautionary_threshold": {
+          "final_biomass": 1.542310413,
+          "monitoring_cost": 1.0,
+          "total_yield": 21.123398729,
+          "years_below_reference": 0.0,
+          "yield_cv": 0.097117823
+        },
+        "precautionary_threshold_minus_fixed_survey_threshold": {
+          "final_biomass": 15.142063577,
+          "monitoring_cost": 0.0,
+          "total_yield": -43.209787858,
+          "years_below_reference": -0.0625,
+          "yield_cv": -0.064578321
+        }
+      },
+      "policies": {
+        "fixed_survey_threshold": {
+          "collapse_rate": 0.0,
+          "mean_biomass": 49.611192876,
+          "mean_final_biomass": 41.144380107,
+          "mean_monitoring_cost": 1.0,
+          "mean_total_yield": 478.323048835,
+          "mean_years_below_reference": 0.0625,
+          "mean_yield_cv": 0.165771268,
+          "n": 16
+        },
+        "joint_monitoring": {
+          "collapse_rate": 0.0,
+          "mean_biomass": 58.499793783,
+          "mean_final_biomass": 57.828754097,
+          "mean_monitoring_cost": 2.0,
+          "mean_total_yield": 456.236659706,
+          "mean_years_below_reference": 0.0,
+          "mean_yield_cv": 0.19831077,
+          "n": 16
+        },
+        "precautionary_threshold": {
+          "collapse_rate": 0.0,
+          "mean_biomass": 63.403217434,
+          "mean_final_biomass": 56.286443684,
+          "mean_monitoring_cost": 1.0,
+          "mean_total_yield": 435.113260977,
+          "mean_years_below_reference": 0.0,
+          "mean_yield_cv": 0.101192947,
+          "n": 16
+        }
+      }
+    },
+    "stable": {
+      "pairwise": {
+        "joint_monitoring_minus_fixed_survey_threshold": {
+          "final_biomass": -0.434956449,
+          "monitoring_cost": 1.0,
+          "total_yield": 0.110773925,
+          "years_below_reference": 0.0,
+          "yield_cv": 0.009151458
+        },
+        "joint_monitoring_minus_precautionary_threshold": {
+          "final_biomass": -14.687117492,
+          "monitoring_cost": 1.0,
+          "total_yield": 88.277114415,
+          "years_below_reference": 0.0,
+          "yield_cv": 0.062086249
+        },
+        "precautionary_threshold_minus_fixed_survey_threshold": {
+          "final_biomass": 14.252161043,
+          "monitoring_cost": 0.0,
+          "total_yield": -88.16634049,
+          "years_below_reference": 0.0,
+          "yield_cv": -0.052934791
+        }
+      },
+      "policies": {
+        "fixed_survey_threshold": {
+          "collapse_rate": 0.0,
+          "mean_biomass": 58.557567776,
+          "mean_final_biomass": 57.985027145,
+          "mean_monitoring_cost": 1.0,
+          "mean_total_yield": 456.119808293,
+          "mean_years_below_reference": 0.0,
+          "mean_yield_cv": 0.187600766,
+          "n": 16
+        },
+        "joint_monitoring": {
+          "collapse_rate": 0.0,
+          "mean_biomass": 58.617882578,
+          "mean_final_biomass": 57.550070696,
+          "mean_monitoring_cost": 2.0,
+          "mean_total_yield": 456.230582218,
+          "mean_years_below_reference": 0.0,
+          "mean_yield_cv": 0.196752224,
+          "n": 16
+        },
+        "precautionary_threshold": {
+          "collapse_rate": 0.0,
+          "mean_biomass": 72.25960302,
+          "mean_final_biomass": 72.237188188,
+          "mean_monitoring_cost": 1.0,
+          "mean_total_yield": 367.953467803,
+          "mean_years_below_reference": 0.0,
+          "mean_yield_cv": 0.134665975,
+          "n": 16
+        }
+      }
+    }
+  },
+  "schema": "fisheries-pilot-analysis/v1",
+  "unit_of_analysis": "synthetic 40-year stock trajectory (16 seeds x 3 regimes x 3 policies)"
+}

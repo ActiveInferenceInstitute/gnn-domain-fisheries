@@ -1,0 +1,12 @@
+test_catchability_diagnostic (test_core.FisheriesCoreTests.test_catchability_diagnostic) ... ok
+test_catchability_regimes (test_core.FisheriesCoreTests.test_catchability_regimes) ... ok
+test_known_trajectory_reference_length_and_positive (test_core.FisheriesCoreTests.test_known_trajectory_reference_length_and_positive) ... ok
+test_monitoring_cost_ordering (test_core.FisheriesCoreTests.test_monitoring_cost_ordering) ... ok
+test_trajectory_deterministic_and_finite (test_core.FisheriesCoreTests.test_trajectory_deterministic_and_finite) ... ok
+test_generate_and_verify_evidence (test_study.FisheriesStudyTests.test_generate_and_verify_evidence) ... ok
+test_protocol_declares_synthetic_and_openmse_gap (test_study.FisheriesStudyTests.test_protocol_declares_synthetic_and_openmse_gap) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.017s
+
+OK
