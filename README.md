@@ -1,12 +1,12 @@
 # Fisheries and changing ecosystems: when should a manager buy a better survey?
 
-[Read the paper](paper/gnn-domain-fisheries.pdf) · [Manuscript source](docs/manuscript/) · [Reproduce the work](docs/release.md) · [Evidence](evidence/) · [Source release v2026.12.23](https://github.com/ActiveInferenceInstitute/gnn-domain-fisheries/tree/v2026.12.23)
+[Read the paper](paper/gnn-domain-fisheries.pdf) · [Manuscript source](docs/manuscript/) · [Reproduce the work](docs/release.md) · [Evidence](evidence/) · [Source release v2026.12.23.1](https://github.com/ActiveInferenceInstitute/gnn-domain-fisheries/tree/v2026.12.23.1)
 
 Daniel Ari Friedman · Active Inference Institute · [daniel@activeinference.institute](mailto:daniel@activeinference.institute)
 
-**Preprint** · [DOI 10.5281/zenodo.25579919](https://doi.org/10.5281/zenodo.25579919) · [Concept DOI 10.5281/zenodo.25579918](https://doi.org/10.5281/zenodo.25579918) · [Zenodo record 25579919](https://zenodo.org/records/25579919) · [Source release v2026.12.23](https://github.com/ActiveInferenceInstitute/gnn-domain-fisheries/releases/tag/v2026.12.23) · [Offline HTML](paper/gnn-domain-fisheries.html) · [Source on main](https://github.com/ActiveInferenceInstitute/gnn-domain-fisheries/tree/main)
+**Preprint** · [DOI 10.5281/zenodo.25581605](https://doi.org/10.5281/zenodo.25581605) · [Concept DOI 10.5281/zenodo.25579918](https://doi.org/10.5281/zenodo.25579918) · [Zenodo record 25581605](https://zenodo.org/records/25581605) · [Source release v2026.12.23.1](https://github.com/ActiveInferenceInstitute/gnn-domain-fisheries/releases/tag/v2026.12.23.1) · [Offline HTML](paper/gnn-domain-fisheries.html) · [Source on main](https://github.com/ActiveInferenceInstitute/gnn-domain-fisheries/tree/main)
 
-**Status: published research preprint; DOI [10.5281/zenodo.25579919](https://doi.org/10.5281/zenodo.25579919) · Source release [v2026.12.23](https://github.com/ActiveInferenceInstitute/gnn-domain-fisheries/tree/v2026.12.23).** Publication-ready manuscript for Fisheries and changing ecosystems in the Active Inference Institute GNN domain series, with the verified pilot code, pinned evidence, tests, historical receipt, six-chapter manuscript and tracked PDF, HTML and offline receipt.
+**Status: published research preprint; DOI [10.5281/zenodo.25581605](https://doi.org/10.5281/zenodo.25581605) · Source release [v2026.12.23.1](https://github.com/ActiveInferenceInstitute/gnn-domain-fisheries/tree/v2026.12.23.1).** Publication-ready manuscript for Fisheries and changing ecosystems in the Active Inference Institute GNN domain series, with the verified pilot code, pinned evidence, tests, historical receipt, six-chapter manuscript and tracked PDF, HTML and offline receipt.
 
 ## Question
 

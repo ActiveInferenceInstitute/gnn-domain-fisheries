@@ -1,6 +1,6 @@
 # Fisheries and changing ecosystems pilot
 
-Local exploratory synthetic stock-survey-fleet pilot for Deferred Study 17. No remote write or public release occurred.
+Local exploratory synthetic stock-survey-fleet pilot for GNN Research Study 17. No remote write or public release occurred.
 
 ## Gate checks
 

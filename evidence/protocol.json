@@ -13,7 +13,7 @@
   },
   "release_boundary": "Local exploratory synthetic stock-survey-fleet pilot only. No remote writes, publication, merge or deposit. No real stock assessment or licensed survey claim.",
   "schema": "fisheries-pilot-protocol/v1",
-  "study": "Deferred Study 17: Fisheries and changing ecosystems",
+  "study": "GNN Research Study 17: Fisheries and changing ecosystems",
   "synthetic_stock": {
     "carrying_capacity": 100.0,
     "cpue_noise_sd": 0.1,

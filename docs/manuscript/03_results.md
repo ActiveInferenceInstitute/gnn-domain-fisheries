@@ -2,7 +2,7 @@
 
 Primary evidence is shown in [@fig:results], secondary comparison in [@fig:sensitivity] and gate verification in [@fig:checks].
 
-Local exploratory synthetic stock-survey-fleet pilot for Deferred Study 17. No remote write or public release occurred.
+Local exploratory synthetic stock-survey-fleet pilot for GNN Research Study 17. No remote write or public release occurred.
 
 ## Gate checks
 
