@@ -1,10 +1,11 @@
 {
   "code_files": {
-    "fisheries_study/__init__.py": "6f69de3eeb365756414a0036cf0a89ea0a66307976f354d2ab695083047a5f54",
+    "fisheries_study/__init__.py": "ce9a402121850638455f44761752fb41a47a6a5c42c2d9d02f06442e867f3723",
     "fisheries_study/core.py": "7ae2a7bbe7077eecf6827341571717cc8d1f774e97d51a7e5a9ad1d2a03ba041",
-    "fisheries_study/study.py": "a6d580955696a2f70ab8bb51ac19727d770e542c5948a3b720916b5811a4c3de",
+    "fisheries_study/study.py": "b25bf2b398d7c8926fb262b4cd900ab1e4c93e74950005595d3a6378cbd16376",
     "run.sh": "e8fcd5656a4123563f85ba5a92070d3a8bb8ef8182264ff95baa0fe20a56af7f",
     "tests/test_core.py": "bb319a4c6220d8c4bea87f8f143bbd350fe81e26c295de191af349a4935a7d46",
+    "tests/test_publication.py": "9323aaf0dfb2016da9161a1e70bb162d1f789f868ebeaeddbb635697c74277d1",
     "tests/test_study.py": "666db5d9a5106571fa5ece7ec4f258175b4db7729b16af373d79462139e42683"
   },
   "created_by": "fisheries_study.study",
@@ -18,12 +19,12 @@
       "sha256": "769bdccb967d450fa1a56b91c09471800a2187625822da7975d320b4b87cfdc8"
     },
     "protocol.json": {
-      "bytes": 2021,
-      "sha256": "3f88f7f3ba465c9925b682fdf2462fc248a6b64e82f77e632100ab80fab43f11"
+      "bytes": 2025,
+      "sha256": "82cc0e006a380f053fb34978511b1598772a5c5babd186a42cce22f02195e2e5"
     },
     "report.md": {
-      "bytes": 1979,
-      "sha256": "9252357d4e0ac7eb1ef94d2c7f8ab49b1e6b150e85fedaa34aa086a0c40dbb4c"
+      "bytes": 1983,
+      "sha256": "433804c0098794869a25f7b99efbf2020237c7e00cb90bb443452e986f837396"
     },
     "trajectory-results.json": {
       "bytes": 56182,

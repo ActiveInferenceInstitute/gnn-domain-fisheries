@@ -47,7 +47,7 @@ def sha256_file(path: Path) -> str:
 def collect_protocol() -> dict[str, Any]:
     return {
         "schema": "fisheries-pilot-protocol/v1",
-        "study": "Deferred Study 17: Fisheries and changing ecosystems",
+        "study": "GNN Research Study 17: Fisheries and changing ecosystems",
         "date": "2026-12-22",
         "release_boundary": "Local exploratory synthetic stock-survey-fleet pilot only. No remote writes, publication, merge or deposit. No real stock assessment or licensed survey claim.",
         "synthetic_stock": {
@@ -212,7 +212,7 @@ def write_report(path: Path, analysis: dict[str, Any]) -> None:
     lines = [
         "# Fisheries and changing ecosystems pilot",
         "",
-        "Local exploratory synthetic stock-survey-fleet pilot for Deferred Study 17. No remote write or public release occurred.",
+        "Local exploratory synthetic stock-survey-fleet pilot for GNN Research Study 17. No remote write or public release occurred.",
         "",
         "## Gate checks",
         "",

@@ -17,7 +17,7 @@
   diagnostic misreads true biomass 100 as 147.5 rising / 62.0 falling. Joint
   monitoring restores yield (456.2 rising) at 2× monitoring cost; precautionary
   policy gives up yield for biomass buffer (56.3–57.8 final biomass).
-- **Deferred:** openMSE ingestion, licensed survey data, real CPUE
+- **Out of scope:** openMSE ingestion, licensed survey data, real CPUE
   hyperstability/effort confounding, multispecies and spatial dynamics,
   stochastic catchability learning.
 - **Boundary:** synthetic protocol only; no remote/public/archive action; prior

@@ -1,1 +1,1 @@
-"""Local exploratory pilot for Deferred Study 17 (fisheries)."""
+"""Local exploratory pilot for GNN Research Study 17 (fisheries)."""

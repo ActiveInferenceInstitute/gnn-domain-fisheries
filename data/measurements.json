@@ -282,7 +282,7 @@
       },
       "release_boundary": "Local exploratory synthetic stock-survey-fleet pilot only. No remote writes, publication, merge or deposit. No real stock assessment or licensed survey claim.",
       "schema": "fisheries-pilot-protocol/v1",
-      "study": "Deferred Study 17: Fisheries and changing ecosystems",
+      "study": "GNN Research Study 17: Fisheries and changing ecosystems",
       "synthetic_stock": {
         "carrying_capacity": 100.0,
         "cpue_noise_sd": 0.1,
@@ -2468,10 +2468,10 @@
   "evidence_files_sha256": {
     "analysis.json": "3fd180707ffab761854847e650454cb102531de90effeef80b92e6fb6775b592",
     "diagnostics.json": "769bdccb967d450fa1a56b91c09471800a2187625822da7975d320b4b87cfdc8",
-    "protocol.json": "3f88f7f3ba465c9925b682fdf2462fc248a6b64e82f77e632100ab80fab43f11",
+    "protocol.json": "82cc0e006a380f053fb34978511b1598772a5c5babd186a42cce22f02195e2e5",
     "trajectory-results.json": "cbc4cfa7cb8b037b9aeb7e801ba7e63bde84688d89e2ac4341c97e1a5948536e"
   },
-  "evidence_manifest_sha256": "e187e77b524b12d3126e872d4e18066321a4d0a889c670f1326594cd634899c6",
+  "evidence_manifest_sha256": "a4cded889ef4ee8796b6b8da0d0a820bd24805632090332b3ce2ee6c0a17384c",
   "study": 17,
   "title": "Fisheries and changing ecosystems"
 }

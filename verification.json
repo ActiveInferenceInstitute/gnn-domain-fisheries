@@ -4,34 +4,33 @@
     "sha256": "3fd180707ffab761854847e650454cb102531de90effeef80b92e6fb6775b592"
   },
   "code_files_sha256": {
-    "fisheries_study/__init__.py": "6f69de3eeb365756414a0036cf0a89ea0a66307976f354d2ab695083047a5f54",
+    "fisheries_study/__init__.py": "ce9a402121850638455f44761752fb41a47a6a5c42c2d9d02f06442e867f3723",
     "fisheries_study/core.py": "7ae2a7bbe7077eecf6827341571717cc8d1f774e97d51a7e5a9ad1d2a03ba041",
-    "fisheries_study/study.py": "a6d580955696a2f70ab8bb51ac19727d770e542c5948a3b720916b5811a4c3de",
-    "run.sh": "a3391039ffe0ed4c38378da468c163b93cd9469a1f2f23e0acd47fb28d134c1f",
+    "fisheries_study/study.py": "b25bf2b398d7c8926fb262b4cd900ab1e4c93e74950005595d3a6378cbd16376",
+    "run.sh": "e8fcd5656a4123563f85ba5a92070d3a8bb8ef8182264ff95baa0fe20a56af7f",
     "tests/test_core.py": "bb319a4c6220d8c4bea87f8f143bbd350fe81e26c295de191af349a4935a7d46",
     "tests/test_study.py": "666db5d9a5106571fa5ece7ec4f258175b4db7729b16af373d79462139e42683"
   },
-  "deferred_rank": 17,
   "evidence": {
     "files_sha256": {
       "analysis.json": "3fd180707ffab761854847e650454cb102531de90effeef80b92e6fb6775b592",
       "diagnostics.json": "769bdccb967d450fa1a56b91c09471800a2187625822da7975d320b4b87cfdc8",
-      "protocol.json": "3f88f7f3ba465c9925b682fdf2462fc248a6b64e82f77e632100ab80fab43f11",
-      "report.md": "9252357d4e0ac7eb1ef94d2c7f8ab49b1e6b150e85fedaa34aa086a0c40dbb4c",
+      "protocol.json": "82cc0e006a380f053fb34978511b1598772a5c5babd186a42cce22f02195e2e5",
+      "report.md": "433804c0098794869a25f7b99efbf2020237c7e00cb90bb443452e986f837396",
       "trajectory-results.json": "cbc4cfa7cb8b037b9aeb7e801ba7e63bde84688d89e2ac4341c97e1a5948536e"
     },
     "manifest": "evidence/manifest.json",
-    "manifest_sha256": "d29205525842694029b50e061949cc7a883203dbfdaaed2f1c8ba00b8c1db19e",
+    "manifest_sha256": "a4cded889ef4ee8796b6b8da0d0a820bd24805632090332b3ce2ee6c0a17384c",
     "replay": {
       "command": "PYTHON=python3.13 sh run.sh verify",
       "evidence_files_checked": 5,
       "log": "verification/replay.log",
-      "log_sha256": "b2c2e2961038020bbe3de81e01242dd98f58f65f9cb63e54a09311a1e3b04bc7",
+      "log_sha256": "457688033631758f29a80f677daeffae04dfdb877a17764a040d9bb8b59bd71b",
       "ok": true,
       "replayed_files": 5
     },
     "study_run_log": "verification/study.log",
-    "study_run_log_sha256": "a64b4b63379b9a4ef65c412d41fd4a4537d263663004702e059ea1082ec9e609"
+    "study_run_log_sha256": "e3d9a7d7aaf8c91765866f9d1929635f0656064215d8c58ba349e9b009f88b8b"
   },
   "gate_checks": {
     "all_finite": true,
@@ -44,10 +43,10 @@
     "trajectory_rows": 144
   },
   "id": "17",
-  "name": "gnn-deferred-17-fisheries",
+  "name": "gnn-domain-fisheries",
   "protocol": {
     "file": "evidence/protocol.json",
-    "sha256": "3f88f7f3ba465c9925b682fdf2462fc248a6b64e82f77e632100ab80fab43f11"
+    "sha256": "82cc0e006a380f053fb34978511b1598772a5c5babd186a42cce22f02195e2e5"
   },
   "python": "3.13.18",
   "release": {
@@ -57,12 +56,13 @@
     "state": "local exploratory candidate, unreleased",
     "uploaded": false
   },
-  "schema": "gnn-deferred-study-verification/v1",
+  "research_rank": 17,
+  "schema": "gnn-research-study-verification/v1",
   "stage": "exploratory-local-pilot",
   "study_metadata": {
     "date": "2026-12-22",
     "release_boundary": "Local exploratory synthetic stock-survey-fleet pilot only. No remote writes, publication, merge or deposit. No real stock assessment or licensed survey claim.",
-    "study": "Deferred Study 17: Fisheries and changing ecosystems"
+    "study": "GNN Research Study 17: Fisheries and changing ecosystems"
   },
   "test_runs": {
     "Python 3.13.18": {
@@ -78,8 +78,8 @@
   },
   "verification_logs_sha256": {
     "verification/check.log": "151c68cb06cef273a93e65a35d9989df3c1f85c402fa42b51f4fb98a7ec3b468",
-    "verification/replay.log": "b2c2e2961038020bbe3de81e01242dd98f58f65f9cb63e54a09311a1e3b04bc7",
-    "verification/study.log": "a64b4b63379b9a4ef65c412d41fd4a4537d263663004702e059ea1082ec9e609",
+    "verification/replay.log": "457688033631758f29a80f677daeffae04dfdb877a17764a040d9bb8b59bd71b",
+    "verification/study.log": "e3d9a7d7aaf8c91765866f9d1929635f0656064215d8c58ba349e9b009f88b8b",
     "verification/test-index.csv": "706f6d94e778d04b0d707ecdd31355782aab01da5a7340a09251db739075e630"
   },
   "verified_utc": "2026-12-23T03:11:27+00:00"
