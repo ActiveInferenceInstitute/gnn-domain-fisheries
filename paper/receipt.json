@@ -1,15 +1,15 @@
 {
-  "source_sha256": "8f98a2aeb9cfaf315498e2e9daa5b67d24057e49ec6d825a4d6467e1f4fc6fa1",
+  "source_sha256": "aa11c5b9c313255e442b477c39c644734adc883337d2f6e288cfe6820cbb9d45",
   "formal_blocks": {},
   "numbered_equations": {},
-  "offline_sha256": "5640c20f0f46e17f911aa33e3b7acab5b0370259251332360ec5f74e53f1217c",
+  "offline_sha256": "de212b4c0adbd1a121e05692eeabe95733b8f89266e967b96ffa42b57a2dbf1a",
   "figures": 5,
   "pages": 12,
   "mathml": 0,
   "internal_links": 40,
   "contact": "daniel@activeinference.institute",
-  "doi_status": "10.5281/zenodo.25579919",
-  "manuscript_doi": "10.5281/zenodo.25579919",
+  "doi_status": "10.5281/zenodo.25581605",
+  "manuscript_doi": "10.5281/zenodo.25581605",
   "release_status": "published",
   "figure_labels": [
     "fig:design",
@@ -17,7 +17,7 @@
     "fig:sensitivity",
     "fig:checks"
   ],
-  "commit": "e09d736cc38914acfc7d23d4e13606e5f9ce9b2f",
-  "pdf_sha256": "4ac70cf0a86466c586e9ee1a42cd21adf56985f96cac97571865be0a60623f2f",
-  "evidence_manifest_sha256": "e187e77b524b12d3126e872d4e18066321a4d0a889c670f1326594cd634899c6"
+  "commit": "5a7ce95e7e64433be0b5205d5535763e83ca5bf2",
+  "pdf_sha256": "ad8e00f9251b2b2966ff1c2cb4600730beb86042bd1ee4afa89b10181d21022f",
+  "evidence_manifest_sha256": "a4cded889ef4ee8796b6b8da0d0a820bd24805632090332b3ce2ee6c0a17384c"
 }
