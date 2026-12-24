@@ -1,4 +1,9 @@
 {
+  "alphaxiv": {
+    "slug": "2612.fisheries-ecosystem-survey-decisions",
+    "track": "ai",
+    "url": "https://www.alphaxiv.org/abs/2612.fisheries-ecosystem-survey-decisions"
+  },
   "alt": "Graphical abstract. When should a manager buy a better survey?. Gate passes: known fixed-survey trajectory reproduced (max error 0.0); Rising catchability (mean 16 seeds): fixed survey policy spends 0.06 Falling catchability: fixed survey ends at 83.2 biomass (357.3 yield),. Scope: Release scenario files with independent population and decision models. Vary catchability without changing biomass. Test whether agents mistake easier observation for population growth.",
   "category": "Ecological governance",
   "components": {
