@@ -36,6 +36,8 @@ def simulate(
     seed_index: int = 0,
     noise_scale: float = 1.0,
     years: int = YEARS,
+    *,
+    biomass_path: list[float] | None = None,
 ) -> dict:
     if policy not in POLICIES:
         raise ValueError(f"Unknown policy {policy}")
@@ -43,6 +45,8 @@ def simulate(
     survey_noise = [max(0.25, 1.0 + noise_scale * rng.gauss(0.0, 0.08)) for _ in range(years)]
     cpue_noise = [max(0.25, 1.0 + noise_scale * rng.gauss(0.0, 0.10)) for _ in range(years)]
     biomass = B0
+    if biomass_path is not None:
+        biomass_path.append(biomass)
     biomass_values = []
     yields = []
     below = 0
@@ -73,6 +77,8 @@ def simulate(
             0.01,
             biomass + INTRINSIC_GROWTH * biomass * (1.0 - biomass / CARRYING_CAPACITY) - catch,
         )
+        if biomass_path is not None:
+            biomass_path.append(biomass)
         if biomass < REFERENCE_POINT:
             below += 1
         if biomass < 10.0:
