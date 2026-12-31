@@ -1,6 +1,7 @@
 import json
 import tempfile
 import unittest
+from unittest.mock import patch
 from pathlib import Path
 
 from fisheries_study import study
@@ -14,6 +15,30 @@ class FisheriesStudyTests(unittest.TestCase):
         self.assertEqual(set(protocol["policies"]), set(POLICIES))
         self.assertIn("openMSE", " ".join(protocol["limitations"]))
         self.assertEqual(protocol["synthetic_stock"]["seeds_per_regime"], SEEDS_PER_REGIME)
+
+    def test_pilot_gate_rejects_failed_joint_recovers_catchability_noise_free(self):
+        rows = study.run_all()
+        diagnostics = study.catchability_diagnostic()
+        self.assertTrue(study.summarize(rows, diagnostics)["gate_checks"]["pilot_gate_satisfied"])
+
+        diagnostics["joint_recovers_catchability_noise_free"] = False
+        gate = study.summarize(rows, diagnostics)["gate_checks"]
+        self.assertFalse(gate["joint_recovers_catchability_noise_free"])
+        self.assertFalse(gate["pilot_gate_satisfied"])
+
+    def test_simulated_path_must_match_reference(self):
+        rows = study.run_all()
+        simulate = study.simulate
+
+        def perturb(*args, **kwargs):
+            result = simulate(*args, **kwargs)
+            kwargs["biomass_path"][2] += 1
+            return result
+
+        with patch.object(study, "simulate", perturb):
+            gate = study.summarize(rows, study.catchability_diagnostic())["gate_checks"]
+        self.assertFalse(gate["known_trajectory_reproduced"])
+        self.assertFalse(gate["pilot_gate_satisfied"])
 
     def test_generate_and_verify_evidence(self):
         with tempfile.TemporaryDirectory() as folder:

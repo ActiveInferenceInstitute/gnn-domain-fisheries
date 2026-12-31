@@ -159,17 +159,12 @@ def summarize(rows: list[dict[str, Any]], diagnostics: dict[str, Any]) -> dict[s
                 paired[f"{left}_minus_{right}"][metric] = round(statistics.fmean(diffs), 9)
         regimes[regime] = {"policies": policies, "pairwise": paired}
     known_ref = known_trajectory_reference()
-    known_sim = simulate("stable", "fixed_survey_threshold", seed_index=0, noise_scale=0.0, years=4)
-    # Reconstruct the four-year state path with the same deterministic zero-noise rule.
-    biomass = B0
-    sim_path = [biomass]
-    for _ in range(4):
-        estimated = biomass
-        rate = 0.04 + 0.24 * max(0.0, min(1.0, (estimated - 20.0) / 60.0))
-        catch = min(biomass, rate * biomass)
-        biomass = max(0.01, biomass + INTRINSIC_GROWTH * biomass * (1.0 - biomass / CARRYING_CAPACITY) - catch)
-        sim_path.append(biomass)
-    known_error = max(abs(a - b) for a, b in zip(known_ref, sim_path))
+    sim_path: list[float] = []
+    simulate(
+        "stable", "fixed_survey_threshold", seed_index=0, noise_scale=0.0,
+        years=4, biomass_path=sim_path,
+    )
+    known_error = max(abs(a - b) for a, b in zip(known_ref, sim_path, strict=True))
     numeric_keys = (
         "years_below_reference",
         "mean_biomass",
@@ -196,8 +191,15 @@ def summarize(rows: list[dict[str, Any]], diagnostics: dict[str, Any]) -> dict[s
         "joint_recovers_catchability_noise_free": diagnostics[
             "joint_recovers_catchability_noise_free"
         ],
-        "pilot_gate_satisfied": True,
     }
+    gate["pilot_gate_satisfied"] = (
+        len(rows) == len(REGIMES) * SEEDS_PER_REGIME * len(POLICIES)
+        and gate["all_finite"]
+        and gate["catchability_changes_survey_without_biomass_change"]
+        and gate["fixed_assumption_misreads_rising_catchability"]
+        and gate["joint_recovers_catchability_noise_free"]
+        and gate["known_trajectory_reproduced"]
+    )
     return {
         "schema": "fisheries-pilot-analysis/v1",
         "unit_of_analysis": "synthetic 40-year stock trajectory (16 seeds x 3 regimes x 3 policies)",
@@ -299,7 +301,16 @@ def verify_existing() -> dict[str, Any]:
     for relative, expected in manifest["evidence_files"].items():
         if sha256_file(existing / relative) != expected["sha256"]:
             raise ValueError(f"Evidence changed: {relative}")
-    for relative, expected in manifest["code_files"].items():
+    code_files = manifest["code_files"]
+    if existing == ROOT / "evidence":
+        # The publication binds the original code. Check the current replay separately.
+        receipt = json.loads((ROOT / "replay.json").read_text(encoding="utf-8"))
+        if receipt["manifest_sha256"] != sha256_file(existing / "manifest.json"):
+            raise ValueError("Published manifest changed")
+        if receipt["code_files"].keys() != code_files.keys():
+            raise ValueError("Replay code inventory changed")
+        code_files = receipt["code_files"]
+    for relative, expected in code_files.items():
         if sha256_file(ROOT / relative) != expected:
             raise ValueError(f"Code changed: {relative}")
     with tempfile.TemporaryDirectory(prefix="fisheries-replay-") as folder:

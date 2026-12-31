@@ -1,0 +1,12 @@
+{
+  "code_files": {
+    "fisheries_study/__init__.py": "ce9a402121850638455f44761752fb41a47a6a5c42c2d9d02f06442e867f3723",
+    "fisheries_study/core.py": "5c1953602d0aa07ac98180def95f67c83b20bef62b9ea6696af2355438d52fe6",
+    "fisheries_study/study.py": "70a787ad3d7126b32cfee9dbe53e1459992de5cc815f535d26295f4c4bbc1add",
+    "run.sh": "e8fcd5656a4123563f85ba5a92070d3a8bb8ef8182264ff95baa0fe20a56af7f",
+    "tests/test_core.py": "bb319a4c6220d8c4bea87f8f143bbd350fe81e26c295de191af349a4935a7d46",
+    "tests/test_publication.py": "9323aaf0dfb2016da9161a1e70bb162d1f789f868ebeaeddbb635697c74277d1",
+    "tests/test_study.py": "710a8678a098a8c319767ee528a79b5d9b7526f872f3b5e8e82447325e34f03e"
+  },
+  "manifest_sha256": "a4cded889ef4ee8796b6b8da0d0a820bd24805632090332b3ce2ee6c0a17384c"
+}
