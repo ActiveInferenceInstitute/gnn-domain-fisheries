@@ -1,0 +1,12 @@
+{
+  "schema": "aii-readiness/v1",
+  "repo": "ActiveInferenceInstitute/gnn-domain-fisheries",
+  "tier": "python-library",
+  "standard_version": "1.1.0",
+  "default_branch": "main",
+  "baseline": {
+    "commit": "d992990d42949c68e6b6be1b45cf74071f2df290",
+    "measured_at": "2027-01-01"
+  },
+  "waivers": []
+}
